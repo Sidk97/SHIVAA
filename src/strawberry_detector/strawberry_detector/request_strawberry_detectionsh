@@ -1,0 +1,1 @@
+ros2 action send_goal /msr/Preprocessing/detection_action shivaa_msgs/action/TriggerDetectionAction {}
